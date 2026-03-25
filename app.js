@@ -1067,12 +1067,17 @@ function toggleAssistMode() {
   assistMode = !assistMode;
   var toggle = document.getElementById('assist-toggle');
   var label = document.getElementById('assist-label');
+  var mobBtn = document.getElementById('mob-assist-btn');
   if (assistMode) {
-    toggle.classList.add('on');
-    label.textContent = '補助モード ON';
+    if(toggle) toggle.classList.add('on');
+    if(label) label.textContent = '補助モード ON';
+    if(mobBtn) mobBtn.style.background = 'var(--sage)';
+    if(mobBtn) mobBtn.style.color = '#fff';
   } else {
-    toggle.classList.remove('on');
-    label.textContent = '補助モード OFF';
+    if(toggle) toggle.classList.remove('on');
+    if(label) label.textContent = '補助モード OFF';
+    if(mobBtn) mobBtn.style.background = 'var(--bg2)';
+    if(mobBtn) mobBtn.style.color = 'var(--text3)';
   }
 }
 
