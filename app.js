@@ -1071,13 +1071,19 @@ function toggleAssistMode() {
   if (assistMode) {
     if(toggle) toggle.classList.add('on');
     if(label) label.textContent = '補助モード ON';
-    if(mobBtn) mobBtn.style.background = 'var(--sage)';
-    if(mobBtn) mobBtn.style.color = '#fff';
+    if(mobBtn) {
+      mobBtn.style.background = 'var(--sage)';
+      mobBtn.style.color = '#fff';
+      mobBtn.style.border = 'none';
+    }
   } else {
     if(toggle) toggle.classList.remove('on');
     if(label) label.textContent = '補助モード OFF';
-    if(mobBtn) mobBtn.style.background = 'var(--bg2)';
-    if(mobBtn) mobBtn.style.color = 'var(--text3)';
+    if(mobBtn) {
+      mobBtn.style.background = 'var(--bg2)';
+      mobBtn.style.color = 'var(--text3)';
+      mobBtn.style.border = '1px solid var(--border)';
+    }
   }
 }
 
